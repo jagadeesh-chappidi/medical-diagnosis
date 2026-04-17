@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medical-diagnosis-semantic-network"
+version = "0.1.0"
+description = "A semantic-network and frame-based medical diagnosis support prototype."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "networkx>=3.4",
+    "neo4j>=5.20",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
